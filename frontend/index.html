@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+    <meta charset="UTF-8">
+    <title>사칙연산 계산기</title>
+</head>
+<body>
+    <h1>사칙연산 계산기</h1>
+
+    <form method="post" action="{{ url_for('calculator') }}">
+        <label for="first">첫 번째 숫자</label>
+        <input id="first" name="first" type="number" step="any" required>
+
+        <label for="operator">연산 기호</label>
+        <select id="operator" name="operator">
+            <option value="+">+</option>
+            <option value="-">−</option>
+            <option value="*">×</option>
+            <option value="/">÷</option>
+        </select>
+
+        <label for="second">두 번째 숫자</label>
+        <input id="second" name="second" type="number" step="any" required>
+
+        <button type="submit">계산하기</button>
+    </form>
+
+
+</body>
+</html>
